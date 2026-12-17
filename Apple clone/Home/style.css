@@ -1,0 +1,497 @@
+*{
+    font-family: sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: #f5f5f7;
+
+}
+
+
+.navbar{
+    /* margin-top: -21px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* border: 1px solid black; */
+    padding: 15px;
+    background-color: rgb(173, 172, 172);
+    /* opacity: 1; */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.65);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    z-index: 1000;
+}
+
+.navbar span{
+    font-size: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.logo{
+    font-size: 25px;
+}
+
+.menu{
+    display: flex;
+    gap: 50px;
+    opacity: 0.8;
+}
+
+
+.navbar a{
+    color: black;
+    text-decoration: none;
+    transition: 0.5s;
+    /* font-size: 20px; */
+}
+
+.navbar a:hover{
+    color: #000000;
+}
+
+
+/* yo chaii fst sectionko */
+
+.bg{
+    background-image: url(image/bg.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    /* line-height: 40px; */
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid white; */
+    font-size: 20px;
+    /* line-height: 40px; */
+}
+
+.offer{
+    /* border: 1px solid ; */
+    border-radius: 10px;
+    background-color:  #232f58 ;
+    padding: 10px;
+    margin-top: 440px;
+}
+
+.btn{
+    padding: 13px;
+    font-size: 20px;
+    border: none;
+    border-radius: 100px;
+    background-color: #0071e3;
+    color: white;
+    cursor: pointer;
+    width: 150px;
+}
+
+.btn:hover{
+    background-color: rgb(123, 2, 2);
+    color: white;
+    transition: 1s all ease;
+}
+
+/* yo chaii second sectionko  */
+
+.bg1{
+    text-align: center;
+    background-image: url(image/bg1.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 75vh;
+    text-align: center;
+    font-size: 26px;
+    background-color: #f5f5f7;
+    line-height: 12px;
+
+}
+
+h1{
+    font-size: 50px;
+}
+
+
+.btn2{
+    margin-left: 20px;
+    color: #0071e3;
+    font-size: 20px;
+    padding: 12px;
+    width: 105px;
+    border: 1px solid #0e6ccb;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btn2:hover{
+    color: white;
+    background-color: black;
+    border: none;
+    transition: 1s all ease
+}
+
+.bg2{
+    text-align: center;
+    background-image: url(image/bg2.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 750px;
+    text-align: center;
+    font-size: 26px;
+    background-color: #a8a8aa;
+}
+
+
+
+.phone{
+    /* border: 1px solid black; */
+    margin-top: 80px;
+    line-height: 12px;
+}
+
+
+/* macbook ko section yo chaii */
+
+.bg3{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    padding: 10px;
+    background-color: white;
+}
+
+
+.item1{
+    /* border: 1px solid black; */
+    margin: 5px;
+    /* padding: 30px; */
+    height: 100vh;
+    /* width: 100%; */
+    font-size: 23px;
+    width: 50%;
+    text-align: center;
+    /* background-color: white; */
+    background-color: #f5f5f7;
+
+}
+
+.item2{
+    /* border: 1px solid black; */
+    margin: 5px;
+    /* padding-top: 30px; */
+    height: 100vh;
+    /* width: 100%; */
+    font-size: 23px;
+    width: 50%;
+    text-align: center;
+    /* background-color: white; */
+    background-color: #f5f5f7;
+
+}
+
+.item1 img{
+    width: 60%;
+    margin-top: 50px;
+}
+
+.item2 img{
+    width: 100%;
+}
+
+.btn0{
+    border: 1px solid #0071e3;
+    border-radius: 25px;
+    font-size: 20px;
+    padding: 13px;
+    margin-left: 20px;
+    width: 86px;
+    color: #0071e3;
+}
+
+.btn0:hover{
+    color: white;
+    background-color: #0071e3;
+    transition: 0.9s;
+}
+
+/* yo chaii watch ko section  */
+
+.bg4{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    padding: 10px;
+    background-color: #f5f5f7
+}
+
+.item3{
+    /* border: 1px solid black; */
+    width: 50%;
+    height: 92vh;
+    margin: 5px;
+    text-align: center;
+    background-color: #000000;
+    color: white;
+
+}
+
+.item3 img{
+    width: 100%;
+    margin-top: -65px;
+    align-items: center;
+}
+
+.item3 h1{
+    margin-top: 30px;
+}
+
+.item3 span{
+    font-weight: 400;
+}
+
+.item3 p{
+    font-size: 25px;
+    margin-top: -36px;
+    color: white;
+}
+
+.btn1{
+    border: 1px solid #0071e3;
+    border-radius: 25px;
+    font-size: 20px;
+    padding: 13px;
+    margin-left: 20px;
+    width: 86px;
+    color: #0071e3;
+    background-color: #000000;
+}
+
+.btn1:hover{
+    color: white;
+    background-color: #0071e3;
+    transition: 1s all ease;
+}
+
+
+.item4{
+    /* border: 1px solid black; */
+    width: 50%;
+    margin: 5px;
+    height: 92vh;
+    background-color: #00224f;
+    text-align: center;
+}
+
+.item4 h1{
+    margin-top: 170px;
+    color: white;
+    font-size: 37px;
+}
+
+.item4 p{
+    font-size: 25px;
+    margin-top: -18px;
+    color: white;
+}
+
+.item4 img{
+    width: 100%;
+    align-items: center;
+}
+
+/* apple upgrade ko sectionho */
+
+.bg5{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #a6a4a4
+}
+
+.upgrade{
+    /* border: 1px solid black; */
+    width: 50%;
+    height: 90vh;
+    text-align: center;
+    margin: 5px;
+    padding: 15px;
+    font-size: 25px;
+    /* background-color: #ffff; */
+    background-color: #f5f5f7;
+}
+
+.upgrade video{
+    width: 60%;
+    margin-top: 50px;
+}
+
+
+.card{
+    /* border: 1px solid black; */
+    padding: 15px;
+    margin: 5px;
+    height: 90vh;
+    width: 50%;
+    text-align: center;
+    font-size: 25px;
+    background-color: #f5f5f7;
+    /* background-color: #ffffff; */
+}
+
+
+.card img{
+    width: 100%;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.btn3{
+    padding: 13px;
+    margin-left: 18px;
+    font-size: 18px;
+    border: 1px solid #0071e3;
+    border-radius: 40px;
+    width: 136px;
+    color: #0071e3;
+    background-color: white;
+    cursor: pointer;
+}
+
+.btn3:hover{
+    color: white;
+    background-color: black;
+    border: none;
+    transition: 1s all ease;
+}
+
+
+
+/* yo chaii slider ko css */
+
+.container{
+    padding: 2rem ;
+    text-align: center;
+}
+
+.slider-wrapper{
+    position: relative;
+    max-width: 83rem;
+    margin: 0 auto;
+}
+
+.slider{
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, 0.25);
+    /* cursor: pointer; */
+    cursor: grab;
+}
+
+.slider img{
+    flex: 1 0 100%;
+    scroll-snap-type: start;
+    object-fit: cover;
+}
+
+.slider-nav{
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.slider-nav a{
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+
+
+/* Footer ko css */
+
+.bg6{
+    /* border: 1px solid black; */
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    /* width: 100%; */
+    height: 100vh;
+}
+
+.fst{
+    /* border: 1px solid black; */
+    display: flex;
+    padding: 20px;
+    margin: auto;
+}
+
+
+.fst a{
+    text-decoration: none;
+    color: #000000;
+    opacity: 0.8;
+    line-height: 29px;
+}
+
+.fst a:hover{
+    border-bottom: 1px solid #000000;
+}
+
+#lst{
+    margin: auto;
+    margin-left: 330px;
+    opacity: 0.8;
+}
+
+#lst a{
+    color: #01488e;
+}
+
+hr{
+    margin: 25px;
+    margin-left: 260px;
+    margin-right:150px;
+}
+
+.footer{
+    margin-left: 330px;
+    margin-bottom: 50px;
+    /* border: 1px solid black; */
+    /* padding: 20px; */
+}
+
+#one{
+    margin-left: 40px;
+}
+
+#two{
+    margin-left: 90px;
+}
+
+
